@@ -20,7 +20,7 @@ const projects = [
     imgPosition: 'center 22%',
     desc: 'Django-based web application with a PostgreSQL backend and REST API integrations, deployed to production.',
     tags: [['Django', ''], ['REST API', 'orange'], ['PostgreSQL', '']],
-    live: 'https://ghm-rodanger1.pythonanywhere.com/',
+    live: 'https://ghm-umber.vercel.app',
     github: 'https://github.com/rodanger/GHM-Api',
   },
   {
@@ -29,7 +29,7 @@ const projects = [
     imgPosition: 'center top',
     desc: 'Parental control platform: a Django REST API, a React dashboard with per-child statistics, browsing history and live screen-time limits, and a Kotlin Android agent that enforces app, website and schedule rules as Device Owner.',
     tags: [['Django', ''], ['React', ''], ['Kotlin', 'orange'], ['Android', 'purple']],
-    live: '#', // TODO: poner la URL pública de GuardLy
+    live: 'https://guardly-kohl.vercel.app',
     github: 'https://github.com/rodanger/GuardLy',
   },
   {
