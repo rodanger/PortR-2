@@ -22,7 +22,7 @@ export default function Navbar() {
   return (
     <nav id="navbar" className={scrolled ? 'scrolled' : ''}>
       <div className="container nav-inner">
-        <span className="nav-logo">rod<span>anger</span>.dev</span>
+        <span className="nav-logo">Rod<span>anger</span>.Rodv</span>
         <ul className="nav-links">
           {links.map(l => (
             <li key={l.href}><a href={l.href}>{l.label}</a></li>
